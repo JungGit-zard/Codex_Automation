@@ -1,0 +1,315 @@
+{
+  "startedAt": "2026-05-01T21:01:26+0900",
+  "publish": true,
+  "extracted": {
+    "ok": true,
+    "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+    "title": "리뷰 | TextBattle: AI Game & Battle",
+    "reviews": [
+      {
+        "index": 0,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 808,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 1,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 1242,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 2,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 1772,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 3,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 2302,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 4,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 2792,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 5,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 3266,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 6,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 3796,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 7,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 4270,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 8,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 4704,
+        "controlText": "답변 수정"
+      },
+      {
+        "index": 9,
+        "author": "",
+        "rating": "",
+        "reviewText": "",
+        "currentReply": "",
+        "hasEdit": true,
+        "hasPublish": false,
+        "top": 5194,
+        "controlText": "답변 수정"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "index": 0,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 1,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 2,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 3,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 4,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 5,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 6,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 7,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 8,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    {
+      "index": 9,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    }
+  ],
+  "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+  "finishedAt": "2026-05-01T21:01:28+0900"
+}

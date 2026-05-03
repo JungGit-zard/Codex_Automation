@@ -1,0 +1,14 @@
+# Local browser/session state
+**/chrome-cdp-profile/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Runtime screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Local temporary files
+*.tmp

@@ -1,0 +1,1848 @@
+{
+  "reviews": {
+    "이용 중 불편을 드려 죄송합니다.||남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.": {
+      "index": 0,
+      "author": "이용 중 불편을 드려 죄송합니다.",
+      "rating": "",
+      "reviewText": "남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다."
+      },
+      "desiredReply": "이용 중 불편을 드려 죄송합니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": false,
+        "reason": "submit button not found",
+        "reply": "이용 중 불편을 드려 죄송합니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      }
+    },
+    "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more||": {
+      "index": 1,
+      "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    "그의 아들 예수님을 믿으십시오.||그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more": {
+      "index": 2,
+      "author": "그의 아들 예수님을 믿으십시오.",
+      "rating": "",
+      "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3)"
+      },
+      "desiredReply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": true,
+        "clicked": "submit+confirm",
+        "reply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      }
+    },
+    "티켓이 없으면 플레이 턴도 제한적이고요.||게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more": {
+      "index": 3,
+      "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+      "rating": "",
+      "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "problem",
+        "positives": [],
+        "issues": [
+          "사용성"
+        ],
+        "body": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8)"
+      },
+      "desiredReply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": true,
+        "clicked": "submit+confirm",
+        "reply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다."
+      }
+    },
+    "||Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more": {
+      "index": 9,
+      "author": "",
+      "rating": "",
+      "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "current reply already matches diagnosis"
+      }
+    },
+    "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more||": {
+      "index": 5,
+      "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    "||리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.": {
+      "index": 6,
+      "author": "",
+      "rating": "",
+      "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다."
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "current reply already matches diagnosis"
+      }
+    },
+    "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.||앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more": {
+      "index": 7,
+      "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+      "rating": "",
+      "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6)"
+      },
+      "desiredReply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": true,
+        "clicked": "submit+confirm",
+        "reply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      }
+    },
+    "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more||": {
+      "index": 8,
+      "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    },
+    "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.||앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3) 표시 expand_more": {
+      "index": 0,
+      "author": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.",
+      "rating": "",
+      "reviewText": "앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [
+          "프롬프트 품질",
+          "이미지 생성 결과",
+          "전반적 만족"
+        ],
+        "issues": [],
+        "body": "앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3)"
+      },
+      "desiredReply": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": false,
+        "reason": "submit button not found",
+        "reply": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      }
+    },
+    "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.||더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more": {
+      "index": 0,
+      "author": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.",
+      "rating": "",
+      "reviewText": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5)"
+      },
+      "desiredReply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": true,
+      "result": {
+        "ok": true,
+        "clicked": "submit+confirm",
+        "reply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      }
+    },
+    "||": {
+      "index": 9,
+      "author": "",
+      "rating": "",
+      "reviewText": "",
+      "currentReply": "",
+      "diagnosis": {
+        "tone": "neutral",
+        "positives": [],
+        "issues": [],
+        "body": ""
+      },
+      "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "needsFix": false,
+      "result": {
+        "ok": true,
+        "skipped": "quality gate blocked unreliable extraction"
+      }
+    }
+  },
+  "runs": [
+    {
+      "startedAt": "2026-05-01T15:41:11+0900",
+      "publish": false,
+      "extracted": {
+        "ok": true,
+        "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+        "title": "리뷰 | TextBattle: AI Game & Battle",
+        "reviews": [
+          {
+            "index": 0,
+            "author": "이용 중 불편을 드려 죄송합니다.",
+            "rating": "",
+            "reviewText": "남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 659,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 1,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1149,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 2,
+            "author": "그의 아들 예수님을 믿으십시오.",
+            "rating": "",
+            "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1643,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 3,
+            "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+            "rating": "",
+            "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2261,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 4,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2871,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 5,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3421,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 6,
+            "author": "",
+            "rating": "",
+            "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3915,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 7,
+            "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+            "rating": "",
+            "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4465,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 8,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4959,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 9,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5453,
+            "controlText": "답변 수정"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "index": 0,
+          "author": "이용 중 불편을 드려 죄송합니다.",
+          "rating": "",
+          "reviewText": "남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다."
+          },
+          "desiredReply": "이용 중 불편을 드려 죄송합니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "이용 중 불편을 드려 죄송합니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 1,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 2,
+          "author": "그의 아들 예수님을 믿으십시오.",
+          "rating": "",
+          "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3)"
+          },
+          "desiredReply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 3,
+          "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+          "rating": "",
+          "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "problem",
+            "positives": [],
+            "issues": [
+              "사용성"
+            ],
+            "body": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8)"
+          },
+          "desiredReply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다."
+          }
+        },
+        {
+          "index": 4,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 5,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 6,
+          "author": "",
+          "rating": "",
+          "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다."
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 7,
+          "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+          "rating": "",
+          "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6)"
+          },
+          "desiredReply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 8,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 9,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        }
+      ],
+      "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+      "finishedAt": "2026-05-01T15:41:30+0900"
+    },
+    {
+      "startedAt": "2026-05-01T16:47:22+0900",
+      "publish": true,
+      "extracted": {
+        "ok": true,
+        "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+        "title": "리뷰 | TextBattle: AI Game & Battle",
+        "reviews": [
+          {
+            "index": 0,
+            "author": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.",
+            "rating": "",
+            "reviewText": "앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 659,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 1,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1221,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 2,
+            "author": "그의 아들 예수님을 믿으십시오.",
+            "rating": "",
+            "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1715,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 3,
+            "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+            "rating": "",
+            "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2333,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 4,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2943,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 5,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3493,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 6,
+            "author": "",
+            "rating": "",
+            "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3987,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 7,
+            "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+            "rating": "",
+            "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4537,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 8,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5031,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 9,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5525,
+            "controlText": "답변 수정"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "index": 0,
+          "author": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.",
+          "rating": "",
+          "reviewText": "앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [
+              "프롬프트 품질",
+              "이미지 생성 결과",
+              "전반적 만족"
+            ],
+            "issues": [],
+            "body": "앞으로도 프롬프트 구성과 이미지 품질을 계속 다듬어 더 좋은 결과를 만들 수 있도록 개선하겠습니다. 기록(3)"
+          },
+          "desiredReply": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "원하는 이미지를 만들 때 기본 프롬프트와 제작 흐름이 도움이 되었고, 결과물 퀄리티도 만족스러우셨다니 정말 기쁩니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 1,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 2,
+          "author": "그의 아들 예수님을 믿으십시오.",
+          "rating": "",
+          "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3)"
+          },
+          "desiredReply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 3,
+          "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+          "rating": "",
+          "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "problem",
+            "positives": [],
+            "issues": [
+              "사용성"
+            ],
+            "body": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8)"
+          },
+          "desiredReply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다."
+          }
+        },
+        {
+          "index": 4,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 5,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 6,
+          "author": "",
+          "rating": "",
+          "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다."
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 7,
+          "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+          "rating": "",
+          "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6)"
+          },
+          "desiredReply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 8,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 9,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        }
+      ],
+      "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+      "finishedAt": "2026-05-01T16:47:31+0900"
+    },
+    {
+      "startedAt": "2026-05-01T20:02:50+0900",
+      "publish": true,
+      "extracted": {
+        "ok": true,
+        "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+        "title": "리뷰 | TextBattle: AI Game & Battle",
+        "reviews": [
+          {
+            "index": 0,
+            "author": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.",
+            "rating": "",
+            "reviewText": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 603,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 1,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1077,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 2,
+            "author": "그의 아들 예수님을 믿으십시오.",
+            "rating": "",
+            "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1551,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 3,
+            "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+            "rating": "",
+            "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2101,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 4,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2671,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 5,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3201,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 6,
+            "author": "",
+            "rating": "",
+            "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3695,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 7,
+            "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+            "rating": "",
+            "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4225,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 8,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4719,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 9,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5193,
+            "controlText": "답변 수정"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "index": 0,
+          "author": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.",
+          "rating": "",
+          "reviewText": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5)"
+          },
+          "desiredReply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 1,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 2,
+          "author": "그의 아들 예수님을 믿으십시오.",
+          "rating": "",
+          "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3)"
+          },
+          "desiredReply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 3,
+          "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+          "rating": "",
+          "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "problem",
+            "positives": [],
+            "issues": [
+              "사용성"
+            ],
+            "body": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8)"
+          },
+          "desiredReply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "submit button not found",
+            "reply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다."
+          }
+        },
+        {
+          "index": 4,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 5,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 6,
+          "author": "",
+          "rating": "",
+          "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다."
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 7,
+          "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+          "rating": "",
+          "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6)"
+          },
+          "desiredReply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": false,
+            "reason": "review control index not found"
+          }
+        },
+        {
+          "index": 8,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 9,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        }
+      ],
+      "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+      "finishedAt": "2026-05-01T20:03:00+0900"
+    },
+    {
+      "startedAt": "2026-05-01T20:04:14+0900",
+      "publish": true,
+      "extracted": {
+        "ok": true,
+        "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+        "title": "리뷰 | TextBattle: AI Game & Battle",
+        "reviews": [
+          {
+            "index": 0,
+            "author": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.",
+            "rating": "",
+            "reviewText": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 623,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 1,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1097,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 2,
+            "author": "그의 아들 예수님을 믿으십시오.",
+            "rating": "",
+            "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1571,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 3,
+            "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+            "rating": "",
+            "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2121,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 4,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2691,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 5,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3221,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 6,
+            "author": "",
+            "rating": "",
+            "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3715,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 7,
+            "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+            "rating": "",
+            "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4245,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 8,
+            "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4739,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 9,
+            "author": "",
+            "rating": "",
+            "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5213,
+            "controlText": "답변 수정"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "index": 0,
+          "author": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.",
+          "rating": "",
+          "reviewText": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "더 다양한 케릭터와의 상호작용, 대사,체팅,음악을 경험하실 수 있도록 노력하겠습니다. 기록(5)"
+          },
+          "desiredReply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": true,
+            "clicked": "submit+confirm",
+            "reply": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 1,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(6)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 2,
+          "author": "그의 아들 예수님을 믿으십시오.",
+          "rating": "",
+          "reviewText": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "그러면 구원받을 것입니다. 회개하십시오. 예수님 없이는 우리는 지옥에 갈 운명입니다. 지옥은 실재합니다. 유튜브에서 \"천국에 가는 법 - 빌 위즈\"를 찾아보세요. This review space is intended for feedback about the app, so we will keep focusing here on improving the game experience for players. We appreciate you taking the time to leave a review. 기록(3)"
+          },
+          "desiredReply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": true,
+            "clicked": "submit+confirm",
+            "reply": "그의 아들 예수님을 믿으십시오.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 3,
+          "author": "티켓이 없으면 플레이 턴도 제한적이고요.",
+          "rating": "",
+          "reviewText": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "problem",
+            "positives": [],
+            "issues": [
+              "사용성"
+            ],
+            "body": "게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. We have noted your review and will carefully review what caused the issue and how we can improve it. We will keep working to provide a more stable, polished, and satisfying play experience. 기록(8)"
+          },
+          "desiredReply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": true,
+            "clicked": "submit+confirm",
+            "reply": "티켓이 없으면 플레이 턴도 제한적이고요.님, 소중한 리뷰 감사합니다. 사용성로 불편을 드렸다면 죄송합니다. 남겨주신 내용을 바탕으로 원인을 확인하고 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 상황을 보내주시면 더 빠르게 확인하겠습니다."
+          }
+        },
+        {
+          "index": 4,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 5,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(8)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 6,
+          "author": "",
+          "rating": "",
+          "reviewText": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다."
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        },
+        {
+          "index": 7,
+          "author": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.",
+          "rating": "",
+          "reviewText": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "앞으로도 플레이할수록 더 편하고 재미있는 경험을 드릴 수 있도록 운영과 업데이트에 신경 쓰겠습니다. 기록(6)"
+          },
+          "desiredReply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": true,
+          "result": {
+            "ok": true,
+            "clicked": "submit+confirm",
+            "reply": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+          }
+        },
+        {
+          "index": 8,
+          "author": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7) 표시 expand_more",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 기록(7)님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 9,
+          "author": "",
+          "rating": "",
+          "reviewText": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": "Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11)"
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "current reply already matches diagnosis"
+          }
+        }
+      ],
+      "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+      "finishedAt": "2026-05-01T20:04:35+0900"
+    },
+    {
+      "startedAt": "2026-05-01T21:01:26+0900",
+      "publish": true,
+      "extracted": {
+        "ok": true,
+        "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+        "title": "리뷰 | TextBattle: AI Game & Battle",
+        "reviews": [
+          {
+            "index": 0,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 808,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 1,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1242,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 2,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 1772,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 3,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2302,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 4,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 2792,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 5,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3266,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 6,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 3796,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 7,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4270,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 8,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 4704,
+            "controlText": "답변 수정"
+          },
+          {
+            "index": 9,
+            "author": "",
+            "rating": "",
+            "reviewText": "",
+            "currentReply": "",
+            "hasEdit": true,
+            "hasPublish": false,
+            "top": 5194,
+            "controlText": "답변 수정"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "index": 0,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 1,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 2,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 3,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 4,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 5,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 6,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 7,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 8,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        },
+        {
+          "index": 9,
+          "author": "",
+          "rating": "",
+          "reviewText": "",
+          "currentReply": "",
+          "diagnosis": {
+            "tone": "neutral",
+            "positives": [],
+            "issues": [],
+            "body": ""
+          },
+          "desiredReply": "소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+          "needsFix": false,
+          "result": {
+            "ok": true,
+            "skipped": "quality gate blocked unreliable extraction"
+          }
+        }
+      ],
+      "screenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_combo_screen.png",
+      "finishedAt": "2026-05-01T21:01:28+0900"
+    }
+  ]
+}

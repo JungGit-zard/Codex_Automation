@@ -1,0 +1,63 @@
+{
+  "reviews": {
+    "9117fdf6": {
+      "author": "괜찮다.",
+      "rating": "1",
+      "reviewText": "😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more 페이지당 리뷰수 10 arrow_drop_down 1~10 chevron_left chevron_right",
+      "reply": "괜찮다.님, 소중한 리뷰 감사합니다. 이용 중 불편을 드려 죄송합니다. 남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.",
+      "edited": false,
+      "lastSeenAt": "2026-05-01T06:32:15.146Z",
+      "lastPostedAt": null
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-05-01T06:27:40.076Z",
+      "publish": false,
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fplay.google.com%2Fconsole%2Fu%2F0%2Fdevelopers%2F6773405528986136291%2Fapp%2F4973437845295956389%2Fuser-feedback%2Freviews&dsh=S-1708207396%3A1777616844645313&followup=https%3A%2F%2Fplay.google.com%2Fconsole%2Fu%2F0%2Fdevelopers%2F6773405528986136291%2Fapp%2F4973437845295956389%2Fuser-feedback%2Freviews&passive=1209600&service=androiddeveloper&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AWa2PauAcdHlcF7wMqOCwdGlLPreshDo-3mPE37QceVjwfXAqXIOfV9mYjDAy_YZLNdNazCKCWdxEQ",
+      "title": "Google Play Console",
+      "reviewCount": 0,
+      "results": []
+    },
+    {
+      "ok": false,
+      "needsLogin": true,
+      "url": "https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fplay.google.com%2Fconsole%2Fu%2F0%2Fdevelopers%2F6773405528986136291%2Fapp%2F4973437845295956389%2Fuser-feedback%2Freviews&dsh=S-365232494%3A1777617024808607&followup=https%3A%2F%2Fplay.google.com%2Fconsole%2Fu%2F0%2Fdevelopers%2F6773405528986136291%2Fapp%2F4973437845295956389%2Fuser-feedback%2Freviews&passive=1209600&service=androiddeveloper&flowName=GlifWebSignIn&flowEntry=ServiceLogin&ifkv=AWa2PatWxt4e4owdg5WKzePgKcvRkFAexyneltcGiF_PVUqJfAmEZzyxj_Yrk8db-t6VQRds_ZmXZA",
+      "title": "Google Play Console",
+      "now": "2026-05-01T06:30:40Z",
+      "reviewCount": 0,
+      "results": [],
+      "message": "CDP Chrome is on Google sign-in. Complete login/2FA in that Chrome window, then run again."
+    },
+    {
+      "at": "2026-05-01T06:32:15.146Z",
+      "publish": true,
+      "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+      "title": "리뷰 | TextBattle: AI Game & Battle",
+      "reviewCount": 1,
+      "results": [
+        {
+          "key": "9117fdf6",
+          "author": "괜찮다.",
+          "rating": "1",
+          "edited": false,
+          "changed": false,
+          "reviewText": "😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨ 기록(11) 표시 expand_more 페이지당 리뷰수 10 arrow_drop_down 1~10 chevron_left chevron_right",
+          "reply": "괜찮다.님, 소중한 리뷰 감사합니다. 이용 중 불편을 드려 죄송합니다. 남겨주신 내용을 확인해 개선하겠습니다. 문제가 계속되면 앱 내 문의로 상세 내용을 보내주시면 더 빠르게 확인하겠습니다.",
+          "needsReply": true,
+          "posted": false,
+          "publishClicked": false,
+          "reason": "reply filled but publish button not found"
+        }
+      ]
+    },
+    {
+      "at": "2026-05-01T06:35:29.263Z",
+      "publish": true,
+      "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+      "title": "리뷰 | TextBattle: AI Game & Battle",
+      "reviewCount": 0,
+      "results": []
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "startedAt": "2026-05-03T11:33:32+09:00",
+  "publish": true,
+  "guidanceRead": [
+    "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\review_memory.md",
+    "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\무조건_최우선_지침.md",
+    "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_refer.md",
+    "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\textbattle_essencial_design.md"
+  ],
+  "recentMemoryChecked": true,
+  "actions": [],
+  "beforeScreenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_hourly_before.png",
+  "beforeState": {
+    "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+    "title": "리뷰 | TextBattle: AI Game & Battle",
+    "controls": [
+      {
+        "index": 0,
+        "controlText": "답변 수정",
+        "pageY": 880,
+        "author": "Play Console 로드 중 평점 arrow_drop_down 보고서 다운로드로 이동 정렬 기준: 최근 리뷰순 리뷰 리뷰 분석 Judge",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "finance_mode 사용자 늘리기 sell Play를 통한 수익 창출 그들이 고쳤어요",
+        "cardText": "도달범위 및 기기 expand_more 리뷰 검색 search 평점 및 리뷰 expand_less Google Play Console 로드 중 평점 arrow_drop_down 보고서 다운로드로 이동 정렬 기준: 최근 리뷰순 리뷰 리뷰 분석 Judge flag link 2026년 5월 3일, 10:14 thumb_up thumb_down visibility_off 테스트 의견 Android vitals 기기 언어: 영어 expand_more 앱 버전 코드: 38 정책 및 프로그램 expand_more 앱 버전 이름: 38.0 star star star star star finance_mode 사용자 늘리기 영어에서 번역됨 원본 리뷰 표시 expand_more sell Play를 통한 수익 창출 그들이 고쳤어요 답변 수정 brightness_1 We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback."
+      },
+      {
+        "index": 1,
+        "controlText": "답변 수정",
+        "pageY": 1374,
+        "author": "expand_more Seung hyun Kim",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴",
+        "cardText": "답변 수정 brightness_1 We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback. 표시 기록(5) expand_more Seung hyun Kim flag link 2026년 5월 1일, 14:47 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴 답변 수정 brightness_1 앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      },
+      {
+        "index": 2,
+        "controlText": "답변 수정",
+        "pageY": 1828,
+        "author": "expand_more 퓨엧",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요!",
+        "cardText": "생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴 답변 수정 brightness_1 앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(6) expand_more 퓨엧 flag link 2026년 5월 1일, 08:19 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요! 답변 수정 brightness_1 퓨엧님 기분 좋은 응원 남겨주셔서 진심으로 감사합니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 3,
+        "controlText": "답변 수정",
+        "pageY": 2398,
+        "author": "expand_more Harry Sidhu",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "컨셉은 정말 마음에 드는데, 게임을 하려면 티켓이 필요하다는 게 좀 아쉽네요. 티켓이 없으면 플레이 턴도 제한적이고요. 게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다.",
+        "cardText": "표시 기록(8) expand_more Harry Sidhu flag link 2026년 4월 30일, 10:07 thumb_up thumb_down 기기 언어: 영어 앱 버전 코드: - 앱 버전 이름: - star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 컨셉은 정말 마음에 드는데, 게임을 하려면 티켓이 필요하다는 게 좀 아쉽네요. 티켓이 없으면 플레이 턴도 제한적이고요. 게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. 답변 수정 brightness_1 Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly."
+      },
+      {
+        "index": 4,
+        "controlText": "답변 수정",
+        "pageY": 2908,
+        "author": "expand_more Cyrus Judkins",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "번역본을 받았으니 이제 시작입니다! 💪🏿",
+        "cardText": "답변 수정 brightness_1 Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly. 표시 기록(10) expand_more Cyrus Judkins flag link 2026년 4월 29일, 12:17 thumb_up thumb_down 기기 언어: 영어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 번역본을 받았으니 이제 시작입니다! 💪🏿 답변 수정 brightness_1 Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨"
+      },
+      {
+        "index": 5,
+        "controlText": "답변 수정",
+        "pageY": 3402,
+        "author": "expand_more 소금새우구이",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "재밋음",
+        "cardText": "답변 수정 brightness_1 Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨ 표시 기록(11) expand_more 소금새우구이 flag link 2026년 4월 28일, 15:03 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밋음 답변 수정 brightness_1 소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 6,
+        "controlText": "답변 수정",
+        "pageY": 3932,
+        "author": "expand_more 五更瑠璃",
+        "deviceLanguage": "일본어",
+        "rating": 5,
+        "reviewText": "일본어에서 번역됨 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+        "cardText": "brightness_1 소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(9) expand_more 五更瑠璃 flag link 2026년 4월 27일, 12:44 thumb_up thumb_down 기기 언어: 일본어 앱 버전 코드: - 앱 버전 이름: - star star star star star 일본어에서 번역됨 원본 리뷰 표시 expand_more 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다. 답변 수정 brightness_1 五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。"
+      },
+      {
+        "index": 7,
+        "controlText": "답변 수정",
+        "pageY": 4426,
+        "author": "expand_more 정수연",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다",
+        "cardText": "답변 수정 brightness_1 五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。 표시 기록(9) expand_more 정수연 flag link 2026년 4월 27일, 00:16 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다 답변 수정 brightness_1 좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      },
+      {
+        "index": 8,
+        "controlText": "답변 수정",
+        "pageY": 4880,
+        "author": "expand_more 김리세",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "👍👍",
+        "cardText": "다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다 답변 수정 brightness_1 좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(7) expand_more 김리세 flag link 2026년 4월 26일, 19:21 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: - 앱 버전 이름: - star star star star star 👍👍 답변 수정 brightness_1 김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 9,
+        "controlText": "답변 수정",
+        "pageY": 5390,
+        "author": "expand_more Sam Levy",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "재밌는 게임",
+        "cardText": "답변 수정 brightness_1 김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(8) expand_more Sam Levy flag link 2026년 4월 25일, 18:18 thumb_up thumb_down 기기 언어: 영어 앱 버전 코드: - 앱 버전 이름: - star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 재밌는 게임 답변 수정 brightness_1 Sam Levy, we are thrilled to hear you enjoyed the game! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨"
+      }
+    ],
+    "publishCount": 0,
+    "editCount": 10,
+    "updateCount": 0
+  },
+  "rememberedReviews": [
+    {
+      "key": "69bffff4d88fe562",
+      "changedSinceLastSeen": false,
+      "index": 0,
+      "author": "리뷰 리뷰 분석 Judge",
+      "deviceLanguage": "영어",
+      "rating": 5,
+      "reviewText": "finance_mode 사용자 늘리기 sell Play를 통한 수익 창출 그들이 고쳤어요",
+      "controlText": "답변 수정",
+      "replyText": "We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback.",
+      "cardHash": "e854bfd4131463b6"
+    },
+    {
+      "key": "1c2454a99774ea9e",
+      "changedSinceLastSeen": false,
+      "index": 1,
+      "author": "Seung hyun Kim",
+      "deviceLanguage": "한국어",
+      "rating": 5,
+      "reviewText": "생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴",
+      "controlText": "답변 수정",
+      "replyText": "We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback. 표시 기록(5) expand_more Seung hyun Kim flag link 2026년 5월 1일, 14:47 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴 답변 수정 brightness_1 앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "cardHash": "7eeffc58c0ce3086"
+    },
+    {
+      "key": "9da75ed31c8aa7d4",
+      "changedSinceLastSeen": false,
+      "index": 2,
+      "author": "퓨엧",
+      "deviceLanguage": "한국어",
+      "rating": 5,
+      "reviewText": "재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요!",
+      "controlText": "답변 수정",
+      "replyText": "앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(6) expand_more 퓨엧 flag link 2026년 5월 1일, 08:19 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요! 답변 수정 brightness_1 퓨엧님 기분 좋은 응원 남겨주셔서 진심으로 감사합니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨",
+      "cardHash": "1f05ad7fd777740d"
+    },
+    {
+      "key": "5b96d24f3fa8ac28",
+      "changedSinceLastSeen": false,
+      "index": 3,
+      "author": "Harry Sidhu",
+      "deviceLanguage": "영어",
+      "rating": 5,
+      "reviewText": "컨셉은 정말 마음에 드는데, 게임을 하려면 티켓이 필요하다는 게 좀 아쉽네요. 티켓이 없으면 플레이 턴도 제한적이고요. 게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다.",
+      "controlText": "답변 수정",
+      "replyText": "Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly.",
+      "cardHash": "93c37ceded87cee5"
+    },
+    {
+      "key": "64b4e46f6e149631",
+      "changedSinceLastSeen": false,
+      "index": 4,
+      "author": "Cyrus Judkins",
+      "deviceLanguage": "영어",
+      "rating": 5,
+      "reviewText": "번역본을 받았으니 이제 시작입니다! 💪🏿",
+      "controlText": "답변 수정",
+      "replyText": "Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly. 표시 기록(10) expand_more Cyrus Judkins flag link 2026년 4월 29일, 12:17 thumb_up thumb_down 기기 언어: 영어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 번역본을 받았으니 이제 시작입니다! 💪🏿 답변 수정 brightness_1 Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we w",
+      "cardHash": "e87bd93e2c07d7ad"
+    },
+    {
+      "key": "7f841d863ced2e91",
+      "changedSinceLastSeen": false,
+      "index": 5,
+      "author": "소금새우구이",
+      "deviceLanguage": "한국어",
+      "rating": 5,
+      "reviewText": "재밋음",
+      "controlText": "답변 수정",
+      "replyText": "Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨ 표시 기록(11) expand_more 소금새우구이 flag link 2026년 4월 28일, 15:03 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밋음 답변 수정 brightness_1 소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨",
+      "cardHash": "69db32a179328bf9"
+    },
+    {
+      "key": "6dd9075b2aa16ac8",
+      "changedSinceLastSeen": false,
+      "index": 6,
+      "author": "五更瑠璃",
+      "deviceLanguage": "일본어",
+      "rating": 5,
+      "reviewText": "일본어에서 번역됨 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다.",
+      "controlText": "답변 수정",
+      "replyText": "소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(9) expand_more 五更瑠璃 flag link 2026년 4월 27일, 12:44 thumb_up thumb_down 기기 언어: 일본어 앱 버전 코드: - 앱 버전 이름: - star star star star star 일본어에서 번역됨 원본 리뷰 표시 expand_more 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다. 답변 수정 brightness_1 五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。",
+      "cardHash": "febf178e252b5a55"
+    },
+    {
+      "key": "1e1cf17ecdce243f",
+      "changedSinceLastSeen": false,
+      "index": 7,
+      "author": "정수연",
+      "deviceLanguage": "한국어",
+      "rating": 5,
+      "reviewText": "다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다",
+      "controlText": "답변 수정",
+      "replyText": "五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。 표시 기록(9) expand_more 정수연 flag link 2026년 4월 27일, 00:16 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다 답변 수정 brightness_1 좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다.",
+      "cardHash": "e0909b941851f5d1"
+    },
+    {
+      "key": "4b3492d67baeaed2",
+      "changedSinceLastSeen": false,
+      "index": 8,
+      "author": "김리세",
+      "deviceLanguage": "한국어",
+      "rating": 5,
+      "reviewText": "👍👍",
+      "controlText": "답변 수정",
+      "replyText": "좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(7) expand_more 김리세 flag link 2026년 4월 26일, 19:21 thumb_up thumb_down 기기 언어: 한국어 앱 버전 코드: - 앱 버전 이름: - star star star star star 👍👍 답변 수정 brightness_1 김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨",
+      "cardHash": "9213637d4a1a7b6b"
+    },
+    {
+      "key": "78a2d8d20bf1a4c9",
+      "changedSinceLastSeen": false,
+      "index": 9,
+      "author": "Sam Levy",
+      "deviceLanguage": "영어",
+      "rating": 5,
+      "reviewText": "재밌는 게임",
+      "controlText": "답변 수정",
+      "replyText": "김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(8) expand_more Sam Levy flag link 2026년 4월 25일, 18:18 thumb_up thumb_down 기기 언어: 영어 앱 버전 코드: - 앱 버전 이름: - star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 재밌는 게임 답변 수정 brightness_1 Sam Levy, we are thrilled to hear you enjoyed the game! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨",
+      "cardHash": "1d4b9c8b0b1490ee"
+    }
+  ],
+  "afterScreenshot": "F:\\2.The_Weekend_Work\\3.Automation\\Google_review\\google_review_hourly_after.png",
+  "afterState": {
+    "url": "https://play.google.com/console/u/0/developers/6773405528986136291/app/4973437845295956389/user-feedback/reviews",
+    "title": "리뷰 | TextBattle: AI Game & Battle",
+    "controls": [
+      {
+        "index": 0,
+        "controlText": "답변 수정",
+        "pageY": 968,
+        "author": "보고서 다운로드로 이동 정렬 기준: 최근 리뷰순 테스트 의견 Android vitals expand_more Judge",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "sell Play를 통한 수익 창출 그들이 고쳤어요 2026년 5월 3일, 11:30",
+        "cardText": "expand_less 리뷰 검색 search Google Play Console 로드 중 평점 리뷰 새로운 리뷰 알림이 사용 중지되었습니다. 환경설정 관리 리뷰 분석 arrow_drop_down 보고서 다운로드로 이동 정렬 기준: 최근 리뷰순 테스트 의견 Android vitals expand_more Judge flag link 2026년 5월 3일, 10:14 thumb_up thumb_down visibility_off 정책 및 프로그램 expand_more 기기: TCL K33 5G 기기 언어: 영어 finance_mode 사용자 늘리기 앱 버전 코드: 38 앱 버전 이름: 38.0 sell Play를 통한 수익 창출 star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 그들이 고쳤어요 답변 수정 2026년 5월 3일, 11:30 brightness_1 We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback."
+      },
+      {
+        "index": 1,
+        "controlText": "답변 수정",
+        "pageY": 1482,
+        "author": "expand_more Seung hyun Kim",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴 2026년 5월 1일, 20:04",
+        "cardText": "답변 수정 2026년 5월 3일, 11:30 brightness_1 We will continue to strive to ensure that you can enjoy playing the game by accepting, discussing, and deliberating on user feedback. we’ll keep reviewing and improving the matchmaking experience. Thank you for your honest feedback. 표시 기록(5) expand_more Seung hyun Kim flag link 2026년 5월 1일, 14:47 thumb_up thumb_down 기기: Samsung Galaxy S23 Ultra 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 생각보다 괜찮다. 내가 원하는 이미지를 프롬프트짜면 기본프롬프트를 제작사가 잘짜놔서 꽤나 고퀄이나옴 답변 수정 2026년 5월 1일, 20:04 brightness_1 앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      },
+      {
+        "index": 2,
+        "controlText": "답변 수정",
+        "pageY": 1956,
+        "author": "expand_more 퓨엧",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요! 2026년 5월 1일, 21:54",
+        "cardText": "답변 수정 2026년 5월 1일, 20:04 brightness_1 앞으로도 전투 흐름과 콘텐츠를 더 다듬어 계속 즐겁게 플레이하실 수 있도록 최선을 다하겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(6) expand_more 퓨엧 flag link 2026년 5월 1일, 08:19 thumb_up thumb_down 기기: Redmi Note 11 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밌고 좋아요. 무엇보다 자캐 연성이 좋은듯...? 운빨요소도 있다보니 좀 흥미진진하네요! 답변 수정 2026년 5월 1일, 21:54 brightness_1 퓨엧님 기분 좋은 응원 남겨주셔서 진심으로 감사합니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 3,
+        "controlText": "답변 수정",
+        "pageY": 2546,
+        "author": "expand_more Harry Sidhu",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "컨셉은 정말 마음에 드는데, 게임을 하려면 티켓이 필요하다는 게 좀 아쉽네요. 티켓이 없으면 플레이 턴도 제한적이고요. 게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. 2026년 5월 1일, 21:24",
+        "cardText": "표시 기록(8) expand_more Harry Sidhu flag link 2026년 4월 30일, 10:07 thumb_up thumb_down 기기: Samsung Galaxy S24 Ultra 기기 언어: 영어 앱 버전 코드: - 앱 버전 이름: - star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 컨셉은 정말 마음에 드는데, 게임을 하려면 티켓이 필요하다는 게 좀 아쉽네요. 티켓이 없으면 플레이 턴도 제한적이고요. 게다가 캐릭터를 만들고 여러 능력을 부여해도 제대로 발동되지 않거나 전투에 아무런 영향을 주지 않는 경우가 많아요. 카드 업그레이드 시스템도 처음에는 이해하기 어려웠는데, 어떻게 사용하는지 알려주는 가이드나 도움말조차 없어서 불편했습니다. 답변 수정 2026년 5월 1일, 21:24 brightness_1 Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly."
+      },
+      {
+        "index": 4,
+        "controlText": "답변 수정",
+        "pageY": 3076,
+        "author": "expand_more Cyrus Judkins",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "번역본을 받았으니 이제 시작입니다! 💪🏿 2026년 5월 1일, 12:08",
+        "cardText": "brightness_1 Thank you for your valuable review. We apologize for any inconvenience caused while using the service. Based on your feedback, we will investigate the issue and work on improvements. If the problem persists, please contact us through the in-app support with more details so we can assist you more quickly. 표시 기록(10) expand_more Cyrus Judkins flag link 2026년 4월 29일, 12:17 thumb_up thumb_down 기기: Samsung Galaxy S10+ 기기 언어: 영어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 번역본을 받았으니 이제 시작입니다! 💪🏿 답변 수정 2026년 5월 1일, 12:08 brightness_1 Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨"
+      },
+      {
+        "index": 5,
+        "controlText": "답변 수정",
+        "pageY": 3590,
+        "author": "expand_more 소금새우구이",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "재밋음 2026년 5월 1일, 21:55",
+        "cardText": "답변 수정 2026년 5월 1일, 12:08 brightness_1 Cyrus Judkins, your kind review really made our day! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨ 표시 기록(11) expand_more 소금새우구이 flag link 2026년 4월 28일, 15:03 thumb_up thumb_down 기기: Samsung Galaxy S24+ 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 재밋음 답변 수정 2026년 5월 1일, 21:55 brightness_1 소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 6,
+        "controlText": "답변 수정",
+        "pageY": 4140,
+        "author": "expand_more 五更瑠璃",
+        "deviceLanguage": "일본어",
+        "rating": 5,
+        "reviewText": "일본어에서 번역됨 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다. 2026년 5월 1일, 12:09",
+        "cardText": "소금새우구이님,즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(9) expand_more 五更瑠璃 flag link 2026년 4월 27일, 12:44 thumb_up thumb_down 기기: Oppo OPPO A74 5G 기기 언어: 일본어 앱 버전 코드: - 앱 버전 이름: - star star star star star 일본어에서 번역됨 원본 리뷰 표시 expand_more 아무것도 쓰는 일이 없을 정도로 게임으로 이루어지지 않는다. 리뷰에 별 0 기능을 원한다고 절실하게 생각했습니다. 답변 수정 2026년 5월 1일, 12:09 brightness_1 五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。"
+      },
+      {
+        "index": 7,
+        "controlText": "답변 수정",
+        "pageY": 4654,
+        "author": "expand_more 정수연",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다 2026년 5월 1일, 20:04",
+        "cardText": "답변 수정 2026년 5월 1일, 12:09 brightness_1 五更瑠璃さん、残念なお気持ちにさせてしまい申し訳ございません。 いただいたレビュー内容を確認し、同じ不満が繰り返されないよう原因と改善点を慎重に見直します。より安定して納得感のあるプレイ体験をお届けできるよう努めてまいります。 표시 기록(9) expand_more 정수연 flag link 2026년 4월 27일, 00:16 thumb_up thumb_down 기기: Samsung Galaxy S25 Edge 기기 언어: 한국어 앱 버전 코드: 38 앱 버전 이름: 38.0 star star star star star 다른건 다 좋은데 원정대 전투에서 10~15렙한테 40~60렙이 10번 넘게 나와서 점수가 너무 많이 떨어졌습니다 답변 수정 2026년 5월 1일, 20:04 brightness_1 좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다."
+      },
+      {
+        "index": 8,
+        "controlText": "답변 수정",
+        "pageY": 5128,
+        "author": "expand_more 김리세",
+        "deviceLanguage": "한국어",
+        "rating": 5,
+        "reviewText": "👍👍 2026년 5월 1일, 21:55",
+        "cardText": "답변 수정 2026년 5월 1일, 20:04 brightness_1 좋게 봐주신 부분은 더 살리고, 아쉬움이 생길 수 있는 흐름은 계속 확인하며 개선해 나가겠습니다.님, 소중한 리뷰 감사합니다. 남겨주신 의견을 꼼꼼히 확인해 서비스 개선에 반영하겠습니다. 표시 기록(7) expand_more 김리세 flag link 2026년 4월 26일, 19:21 thumb_up thumb_down 기기: Samsung Galaxy S25+ 기기 언어: 한국어 앱 버전 코드: - 앱 버전 이름: - star star star star star 👍👍 답변 수정 2026년 5월 1일, 21:55 brightness_1 김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨"
+      },
+      {
+        "index": 9,
+        "controlText": "답변 수정",
+        "pageY": 5658,
+        "author": "expand_more Sam Levy",
+        "deviceLanguage": "영어",
+        "rating": 5,
+        "reviewText": "재밌는 게임 2026년 5월 1일, 13:08",
+        "cardText": "brightness_1 김리세님! 즐겁게 플레이해 주셨다는 말씀에 개발팀 모두 힘이 납니다! 즐겁게 플레이해 주셨다는 말이 개발팀에 큰 힘이 됩니다 😊 앞으로도 전투의 재미와 성장의 손맛을 더 잘 느끼실 수 있도록 콘텐츠와 편의성을 꾸준히 다듬어가겠습니다. 소중한 응원에 보답할 수 있게 더 좋은 경험을 준비하겠습니다 ✨ 표시 기록(8) expand_more Sam Levy flag link 2026년 4월 25일, 18:18 thumb_up thumb_down 기기: Blu B160V 기기 언어: 영어 앱 버전 코드: - 앱 버전 이름: - star star star star star 영어에서 번역됨 원본 리뷰 표시 expand_more 재밌는 게임 답변 수정 2026년 5월 1일, 13:08 brightness_1 Sam Levy, we are thrilled to hear you enjoyed the game! Hearing that you enjoyed the game truly motivates our team 😊 We will keep polishing the battle flow, progression feel, content, and convenience so the experience stays fun and satisfying. Your support means a lot, and we will work hard to repay it with better updates ✨"
+      }
+    ],
+    "publishCount": 0,
+    "editCount": 10,
+    "updateCount": 0
+  },
+  "finishedAt": "2026-05-03T11:33:58+09:00"
+}
